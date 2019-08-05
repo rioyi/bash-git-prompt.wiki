@@ -1,5 +1,5 @@
 probando
 
-```
+```ruby
 puts 'hola'
 ```
